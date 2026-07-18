@@ -28,8 +28,6 @@ Work in progress. Built as part of a weekend learning exercise.
 - Fundamentals of distributed systems, such as coordination and failure handling
 
 
--   [Gurux3](https://www.github/Gurux3.com)
-
 ## License
 
 MIT
